@@ -58,10 +58,13 @@ Fields            :rma: ``SimpleReturnInterface``
 .. [#] **simplereturns_adminhtml_rma_edit_save_after**
 
 ================  ===================================
-Class             ```AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost`` <https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/EditPost.php>`__
+Class             |AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost|
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
 ================  ===================================
+
+.. |AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost``
+.. _AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/EditPost.php
 
 .. [#] **simplereturns_adminhtml_rma_status_edit_save_before**
 
