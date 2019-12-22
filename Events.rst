@@ -20,28 +20,20 @@ Adminhtml
 Events dispatched in ``adminhtml`` area.
 
 ================  ===================================
-Event             simplereturns_adminhtml_rma_create_save_before
+Event             *simplereturns_adminhtml_rma_create_save_before*
 Data Type         ``array``
 Fields            :order_id: ``int``
-                  :status: ``status``
+                  :status: ``string``
+                  :reason: ``string``
+                  :resolution: ``string``
+                  :comments: ``string``
+                  :remote_ip: ``string``
+                  :token: ``string``
+                  :created_at: ``string``
 ================  ===================================
 
-+----------------+------------+
-| Key            | Value      |
-+================+============+
-| ``order_id``   | ``int``    |
-+----------------+------------+
-| ``status``     | ``string`` |
-+----------------+------------+
-| ``reason``     | ``string`` |
-+----------------+------------+
-| ``resolution`` | ``string`` |
-+----------------+------------+
-| ``comments``   | ``string`` |
-+----------------+------------+
-|  ``remote_ip`` | ``string`` |
-+----------------+------------+
-| ``token``      | ``string`` |
-+----------------+------------+
-| ``created_at`` | ``string`` |
-+----------------+------------+
+================  ===================================
+Event             *simplereturns_adminhtml_rma_create_save_after*
+Data Type         ``array``
+Fields            :rma: ``SimpleReturnInterface``
+================  ===================================
