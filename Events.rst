@@ -24,6 +24,7 @@ Events
 .. [#one] **simplereturns_adminhtml_rma_create_save_before**
 
 ================  ===================================
+Event             [#one] **simplereturns_adminhtml_rma_create_save_before**
 Area              ``adminhtml``
 Class             |AdminhtmlRmaCreateSaveBeforeClass|_
 Type              ``array``
