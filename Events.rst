@@ -19,8 +19,12 @@ Adminhtml
 
 Events dispatched in ``adminhtml`` area.
 
-:Name: simplereturns_adminhtml_rma_create_save_before
-:Data: ``array``
+================  ===================================
+Event             simplereturns_adminhtml_rma_create_save_before
+Data Type         ``array``
+Fields            :order_id: ``int``
+                  :status: ``status``
+================  ===================================
 
 +----------------+------------+
 | Key            | Value      |
