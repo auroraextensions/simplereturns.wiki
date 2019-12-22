@@ -1,27 +1,30 @@
 The following events are currently supported:
 
-:Adminhtml:
-    simplereturns_adminhtml_rma_create_save_before
-    simplereturns_adminhtml_rma_create_save_after
-    simplereturns_adminhtml_rma_edit_save_before
-    simplereturns_adminhtml_rma_edit_save_after
-    simplereturns_adminhtml_rma_status_edit_save_before
-    simplereturns_adminhtml_rma_status_edit_save_after
+**Adminhtml:**
 
-:Frontend:
-    simplereturns_rma_create_save_before
-    simplereturns_rma_create_save_after
-    simplereturns_rma_edit_save_before
-    simplereturns_rma_edit_save_after
+.. [#]_ simplereturns_adminhtml_rma_create_save_before
+.. [#]_ simplereturns_adminhtml_rma_create_save_after
+.. [#]_ simplereturns_adminhtml_rma_edit_save_before
+.. [#]_ simplereturns_adminhtml_rma_edit_save_after
+.. [#]_ simplereturns_adminhtml_rma_status_edit_save_before
+.. [#]_ simplereturns_adminhtml_rma_status_edit_save_after
+
+**Frontend:**
+
+.. [#]_ simplereturns_rma_create_save_before
+.. [#]_ simplereturns_rma_create_save_after
+.. [#]_ simplereturns_rma_edit_save_before
+.. [#]_ simplereturns_rma_edit_save_after
 
 Adminhtml
 """""""""
 
 Events dispatched in ``adminhtml`` area.
 
+.. [#] **simplereturns_adminhtml_rma_create_save_before**
+
 ================  ===================================
-Event             *simplereturns_adminhtml_rma_create_save_before*
-Data Type         ``array``
+Type              ``array``
 Fields            :order_id: ``int``
                   :status: ``string``
                   :reason: ``string``
@@ -32,15 +35,17 @@ Fields            :order_id: ``int``
                   :created_at: ``string``
 ================  ===================================
 
+.. [#] **simplereturns_adminhtml_rma_create_save_after**
+
 ================  ===================================
-Event             *simplereturns_adminhtml_rma_create_save_after*
-Data Type         ``array``
+Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
 ================  ===================================
 
+.. [#] **simplereturns_adminhtml_rma_edit_save_before**
+
 ================  ===================================
-Event             *simplereturns_adminhtml_rma_edit_save_before*
-Data Type         ``array``
+Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
                   :status: ``string``
                   :reason: ``string``
@@ -48,18 +53,20 @@ Fields            :rma: ``SimpleReturnInterface``
                   :comments: ``string``
 ================  ===================================
 
+.. [#] **simplereturns_adminhtml_rma_edit_save_after**
+
 ================  ===================================
-Event             *simplereturns_adminhtml_rma_edit_save_after*
-Data Type         ``array``
+Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
 ================  ===================================
 
 Frontend
 """"""""
 
+.. [#] **simplereturns_rma_create_save_before**
+
 ================  ===================================
-Event             *simplereturns_rma_create_save_before*
-Data Type         ``array``
+Type              ``array``
 Fields            :order_id: ``int``
                   :status: ``string``
                   :reason: ``string``
@@ -70,15 +77,17 @@ Fields            :order_id: ``int``
                   :created_at: ``string``
 ================  ===================================
 
+.. [#] **simplereturns_rma_create_save_after**
+
 ================  ===================================
-Event             *simplereturns_rma_create_save_after*
-Data Type         ``array``
+Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
 ================  ===================================
 
+.. [#] **simplereturns_rma_edit_save_before**
+
 ================  ===================================
-Event             *simplereturns_rma_edit_save_before*
-Data Type         ``array``
+Type              ``array``
 Fields            :rma_id: ``int``
                   :status: ``string``
                   :reason: ``string``
@@ -88,8 +97,9 @@ Fields            :rma_id: ``int``
                   :token: ``string``
 ================  ===================================
 
+.. [#] **simplereturns_rma_edit_save_after**
+
 ================  ===================================
-Event             *simplereturns_rma_edit_save_after*
-Data Type         ``array``
+Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
 ================  ===================================
