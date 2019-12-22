@@ -1,6 +1,8 @@
 The following events are currently supported:
 
-:Adminhtml:
+Adminhtml
+---------
+
 |  [#]_ simplereturns_adminhtml_rma_create_save_before
 |  [#]_ simplereturns_adminhtml_rma_create_save_after
 |  [#]_ simplereturns_adminhtml_rma_edit_save_before
@@ -8,20 +10,18 @@ The following events are currently supported:
 |  [#]_ simplereturns_adminhtml_rma_status_edit_save_before
 |  [#]_ simplereturns_adminhtml_rma_status_edit_save_after
 
-:Frontend:
+Frontend
+--------
+
 |  [#]_ simplereturns_rma_create_save_before
 |  [#]_ simplereturns_rma_create_save_after
 |  [#]_ simplereturns_rma_edit_save_before
 |  [#]_ simplereturns_rma_edit_save_after
 
-Adminhtml
-"""""""""
-
-Events dispatched in ``adminhtml`` area.
-
 .. [#] **simplereturns_adminhtml_rma_create_save_before**
 
 ================  ===================================
+Area              ``adminhtml``
 Class             |AdminhtmlRmaCreateSaveBeforeClass|_
 Type              ``array``
 Fields            :order_id: ``int``
@@ -40,6 +40,7 @@ Fields            :order_id: ``int``
 .. [#] **simplereturns_adminhtml_rma_create_save_after**
 
 ================  ===================================
+Area              ``adminhtml``
 Class             |AdminhtmlRmaCreateSaveAfterClass|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
@@ -51,6 +52,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. [#] **simplereturns_adminhtml_rma_edit_save_before**
 
 ================  ===================================
+Area              ``adminhtml``
 Class             |AdminhtmlRmaEditSaveBeforeClass|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
@@ -66,6 +68,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. [#] **simplereturns_adminhtml_rma_edit_save_after**
 
 ================  ===================================
+Area              ``adminhtml``
 Class             |AdminhtmlRmaEditSaveAfterClass|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
@@ -77,6 +80,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. [#] **simplereturns_adminhtml_rma_status_edit_save_before**
 
 ================  ===================================
+Area              ``adminhtml``
 Class             |AdminhtmlRmaStatusEditSaveBeforeClass|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
@@ -89,6 +93,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. [#] **simplereturns_adminhtml_rma_status_edit_save_after**
 
 ================  ===================================
+Area              ``adminhtml``
 Class             |AdminhtmlRmaStatusEditSaveAfterClass|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
@@ -97,12 +102,10 @@ Fields            :rma: ``SimpleReturnInterface``
 .. |AdminhtmlRmaStatusEditSaveAfterClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\Status\EditPost``
 .. _AdminhtmlRmaStatusEditSaveAfterClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/Status/EditPost.php
 
-Frontend
-""""""""
-
 .. [#] **simplereturns_rma_create_save_before**
 
 ================  ===================================
+Area              ``frontend``
 Class             |FrontendRmaCreateSaveBeforeClass|_
 Type              ``array``
 Fields            :order_id: ``int``
@@ -121,6 +124,7 @@ Fields            :order_id: ``int``
 .. [#] **simplereturns_rma_create_save_after**
 
 ================  ===================================
+Area              ``frontend``
 Class             |FrontendRmaCreateSaveAfterClass|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
@@ -132,6 +136,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. [#] **simplereturns_rma_edit_save_before**
 
 ================  ===================================
+Area              ``frontend``
 Class             |FrontendRmaEditSaveBeforeClass|_
 Type              ``array``
 Fields            :rma_id: ``int``
@@ -149,6 +154,7 @@ Fields            :rma_id: ``int``
 .. [#] **simplereturns_rma_edit_save_after**
 
 ================  ===================================
+Area              ``frontend``
 Class             |FrontendRmaEditSaveAfterClass|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
