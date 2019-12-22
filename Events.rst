@@ -58,7 +58,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. [#] **simplereturns_adminhtml_rma_edit_save_after**
 
 ================  ===================================
-Class             |AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost|
+Class             |AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost|_
 Type              ``array``
 Fields            :rma: ``SimpleReturnInterface``
 ================  ===================================
