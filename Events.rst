@@ -19,19 +19,17 @@ Adminhtml
 
 Events dispatched in ``adminhtml`` area.
 
-Name: simplereturns_adminhtml_rma_create_save_before
-
-Data: ``array``
+:Name: simplereturns_adminhtml_rma_create_save_before
+:Data: ``array``
 
 .. code-block:: php
-
     [
-        'order_id' => ``int``,
-        'status' => ``string``,
-        'reason' => ``string``,
-        'resolution' => ``string``,
-        'comments' => ``string``,
-        'remote_ip' => ``string``,
-        'token' => ``string``,
-        'created_at' => ``string``,
+        'order_id' => int,
+        'status' => string,
+        'reason' => string,
+        'resolution' => string,
+        'comments' => string,
+        'remote_ip' => string,
+        'token' => string,
+        'created_at' => string,
     ]
