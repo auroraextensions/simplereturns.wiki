@@ -2,19 +2,19 @@ The following events are currently supported:
 
 **Adminhtml:**
 
-.. [#]_ simplereturns_adminhtml_rma_create_save_before
-.. [#]_ simplereturns_adminhtml_rma_create_save_after
-.. [#]_ simplereturns_adminhtml_rma_edit_save_before
-.. [#]_ simplereturns_adminhtml_rma_edit_save_after
-.. [#]_ simplereturns_adminhtml_rma_status_edit_save_before
-.. [#]_ simplereturns_adminhtml_rma_status_edit_save_after
+[#]_ simplereturns_adminhtml_rma_create_save_before
+[#]_ simplereturns_adminhtml_rma_create_save_after
+[#]_ simplereturns_adminhtml_rma_edit_save_before
+[#]_ simplereturns_adminhtml_rma_edit_save_after
+[#]_ simplereturns_adminhtml_rma_status_edit_save_before
+[#]_ simplereturns_adminhtml_rma_status_edit_save_after
 
 **Frontend:**
 
-.. [#]_ simplereturns_rma_create_save_before
-.. [#]_ simplereturns_rma_create_save_after
-.. [#]_ simplereturns_rma_edit_save_before
-.. [#]_ simplereturns_rma_edit_save_after
+[#]_ simplereturns_rma_create_save_before
+[#]_ simplereturns_rma_create_save_after
+[#]_ simplereturns_rma_edit_save_before
+[#]_ simplereturns_rma_edit_save_after
 
 Adminhtml
 """""""""
