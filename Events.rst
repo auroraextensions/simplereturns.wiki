@@ -3,25 +3,25 @@ The following events are currently supported:
 Adminhtml
 ---------
 
-|  [#] simplereturns_adminhtml_rma_create_save_before
-|  [#] simplereturns_adminhtml_rma_create_save_after
-|  [#] simplereturns_adminhtml_rma_edit_save_before
-|  [#] simplereturns_adminhtml_rma_edit_save_after
-|  [#] simplereturns_adminhtml_rma_status_edit_save_before
-|  [#] simplereturns_adminhtml_rma_status_edit_save_after
+|  [#]_ simplereturns_adminhtml_rma_create_save_before
+|  [#]_ simplereturns_adminhtml_rma_create_save_after
+|  [#]_ simplereturns_adminhtml_rma_edit_save_before
+|  [#]_ simplereturns_adminhtml_rma_edit_save_after
+|  [#]_ simplereturns_adminhtml_rma_status_edit_save_before
+|  [#]_ simplereturns_adminhtml_rma_status_edit_save_after
 
 Frontend
 --------
 
-|  [#] simplereturns_rma_create_save_before
-|  [#] simplereturns_rma_create_save_after
-|  [#] simplereturns_rma_edit_save_before
-|  [#] simplereturns_rma_edit_save_after
+|  [#]_ simplereturns_rma_create_save_before
+|  [#]_ simplereturns_rma_create_save_after
+|  [#]_ simplereturns_rma_edit_save_before
+|  [#]_ simplereturns_rma_edit_save_after
 
 Events
 ------
 
-.. [#]_ **simplereturns_adminhtml_rma_create_save_before**
+.. [#] **simplereturns_adminhtml_rma_create_save_before**
 
 ================  ===================================
 Area              ``adminhtml``
@@ -40,7 +40,7 @@ Fields            :order_id: ``int``
 .. |AdminhtmlRmaCreateSaveBeforeClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\CreatePost``
 .. _AdminhtmlRmaCreateSaveBeforeClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/CreatePost.php
 
-.. [#]_ **simplereturns_adminhtml_rma_create_save_after**
+.. [#] **simplereturns_adminhtml_rma_create_save_after**
 
 ================  ===================================
 Area              ``adminhtml``
@@ -52,7 +52,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. |AdminhtmlRmaCreateSaveAfterClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\CreatePost``
 .. _AdminhtmlRmaCreateSaveAfterClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/CreatePost.php
 
-.. [#]_ **simplereturns_adminhtml_rma_edit_save_before**
+.. [#] **simplereturns_adminhtml_rma_edit_save_before**
 
 ================  ===================================
 Area              ``adminhtml``
@@ -68,7 +68,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. |AdminhtmlRmaEditSaveBeforeClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost``
 .. _AdminhtmlRmaEditSaveBeforeClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/EditPost.php
 
-.. [#]_ **simplereturns_adminhtml_rma_edit_save_after**
+.. [#] **simplereturns_adminhtml_rma_edit_save_after**
 
 ================  ===================================
 Area              ``adminhtml``
@@ -80,7 +80,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. |AdminhtmlRmaEditSaveAfterClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost``
 .. _AdminhtmlRmaEditSaveAfterClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/EditPost.php
 
-.. [#]_ **simplereturns_adminhtml_rma_status_edit_save_before**
+.. [#] **simplereturns_adminhtml_rma_status_edit_save_before**
 
 ================  ===================================
 Area              ``adminhtml``
@@ -93,7 +93,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. |AdminhtmlRmaStatusEditSaveBeforeClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\Status\EditPost``
 .. _AdminhtmlRmaStatusEditSaveBeforeClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/Status/EditPost.php
 
-.. [#]_ **simplereturns_adminhtml_rma_status_edit_save_after**
+.. [#] **simplereturns_adminhtml_rma_status_edit_save_after**
 
 ================  ===================================
 Area              ``adminhtml``
@@ -105,7 +105,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. |AdminhtmlRmaStatusEditSaveAfterClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\Status\EditPost``
 .. _AdminhtmlRmaStatusEditSaveAfterClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/Status/EditPost.php
 
-.. [#]_ **simplereturns_rma_create_save_before**
+.. [#] **simplereturns_rma_create_save_before**
 
 ================  ===================================
 Area              ``frontend``
@@ -124,7 +124,7 @@ Fields            :order_id: ``int``
 .. |FrontendRmaCreateSaveBeforeClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Rma\CreatePost``
 .. _FrontendRmaCreateSaveBeforeClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Rma/CreatePost.php
 
-.. [#]_ **simplereturns_rma_create_save_after**
+.. [#] **simplereturns_rma_create_save_after**
 
 ================  ===================================
 Area              ``frontend``
@@ -136,7 +136,7 @@ Fields            :rma: ``SimpleReturnInterface``
 .. |FrontendRmaCreateSaveAfterClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Rma\CreatePost``
 .. _FrontendRmaCreateSaveAfterClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Rma/CreatePost.php
 
-.. [#]_ **simplereturns_rma_edit_save_before**
+.. [#] **simplereturns_rma_edit_save_before**
 
 ================  ===================================
 Area              ``frontend``
@@ -154,7 +154,7 @@ Fields            :rma_id: ``int``
 .. |FrontendRmaEditSaveBeforeClass| replace:: ``AuroraExtensions\SimpleReturns\Controller\Rma\EditPost``
 .. _FrontendRmaEditSaveBeforeClass: https://github.com/auroraextensions/simplereturns/blob/master/Controller/Rma/EditPost.php
 
-.. [#]_ **simplereturns_rma_edit_save_after**
+.. [#] **simplereturns_rma_edit_save_after**
 
 ================  ===================================
 Area              ``frontend``
