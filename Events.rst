@@ -9,6 +9,8 @@ The following events are currently supported:
 | [#]_ simplereturns_adminhtml_rma_status_edit_save_before
 | [#]_ simplereturns_adminhtml_rma_status_edit_save_after
 
+..
+
 **Frontend:**
 
 | [#]_ simplereturns_rma_create_save_before
@@ -54,6 +56,22 @@ Fields            :rma: ``SimpleReturnInterface``
 ================  ===================================
 
 .. [#] **simplereturns_adminhtml_rma_edit_save_after**
+
+================  ===================================
+Class             ```AuroraExtensions\SimpleReturns\Controller\Adminhtml\Rma\EditPost`` <https://github.com/auroraextensions/simplereturns/blob/master/Controller/Adminhtml/Rma/EditPost.php>`__
+Type              ``array``
+Fields            :rma: ``SimpleReturnInterface``
+================  ===================================
+
+.. [#] **simplereturns_adminhtml_rma_status_edit_save_before**
+
+================  ===================================
+Type              ``array``
+Fields            :rma: ``SimpleReturnInterface``
+                  :status: ``string``
+================  ===================================
+
+.. [#] **simplereturns_adminhtml_rma_status_edit_save_after**
 
 ================  ===================================
 Type              ``array``
