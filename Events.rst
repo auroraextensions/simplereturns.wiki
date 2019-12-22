@@ -18,6 +18,9 @@ Frontend
 |  [#]_ simplereturns_rma_edit_save_before
 |  [#]_ simplereturns_rma_edit_save_after
 
+Events
+------
+
 .. [#] **simplereturns_adminhtml_rma_create_save_before**
 
 ================  ===================================
