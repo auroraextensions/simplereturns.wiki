@@ -48,7 +48,6 @@ Sample   ``$observer->getEvent()->getRma();``
 Event    **simplereturns_adminhtml_rma_edit_save_before**
 Class    |AdminhtmlRmaEditSaveBeforeClass|_
 Area     ``adminhtml``
-Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
          :status: ``string``
          :reason: ``string``
@@ -61,7 +60,6 @@ Sample   ``$observer->getEvent()->getReason();``
 Event    **simplereturns_adminhtml_rma_edit_save_after**
 Class    |AdminhtmlRmaEditSaveAfterClass|_
 Area     ``adminhtml``
-Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
@@ -70,7 +68,6 @@ Sample   ``$observer->getEvent()->getRma();``
 Event    **simplereturns_adminhtml_rma_status_edit_save_before**
 Class    |AdminhtmlRmaStatusEditSaveBeforeClass|_
 Area     ``adminhtml``
-Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
          :status: ``string``
 Sample   ``$observer->getEvent()->getStatus();``
@@ -80,7 +77,6 @@ Sample   ``$observer->getEvent()->getStatus();``
 Event    **simplereturns_adminhtml_rma_status_edit_save_after**
 Class    |AdminhtmlRmaStatusEditSaveAfterClass|_
 Area     ``adminhtml``
-Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
@@ -89,7 +85,6 @@ Sample   ``$observer->getEvent()->getRma();``
 Event    **simplereturns_rma_create_save_before**
 Class    |FrontendRmaCreateSaveBeforeClass|_
 Area     ``frontend``
-Type     ``array``
 Fields   :order_id: ``int``
          :status: ``string``
          :reason: ``string``
@@ -105,7 +100,6 @@ Sample   ``$observer->getEvent()->getOrderId();``
 Event    **simplereturns_rma_create_save_after**
 Class    |FrontendRmaCreateSaveAfterClass|_
 Area     ``frontend``
-Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
@@ -114,7 +108,6 @@ Sample   ``$observer->getEvent()->getRma();``
 Event    **simplereturns_rma_edit_save_before**
 Class    |FrontendRmaEditSaveBeforeClass|_
 Area     ``frontend``
-Type     ``array``
 Fields   :rma_id: ``int``
          :status: ``string``
          :reason: ``string``
@@ -129,7 +122,6 @@ Sample   ``$observer->getEvent()->getComments();``
 Event    **simplereturns_rma_edit_save_after**
 Class    |FrontendRmaEditSaveAfterClass|_
 Area     ``frontend``
-Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
