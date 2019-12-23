@@ -3,20 +3,20 @@ The following events are currently supported:
 Adminhtml
 ---------
 
-1. simplereturns_adminhtml_rma_create_save_before
-2. simplereturns_adminhtml_rma_create_save_after
-3. simplereturns_adminhtml_rma_edit_save_before
-4. simplereturns_adminhtml_rma_edit_save_after
-5. simplereturns_adminhtml_rma_status_edit_save_before
-6. simplereturns_adminhtml_rma_status_edit_save_after
+1. *simplereturns_adminhtml_rma_create_save_before*
+2. *simplereturns_adminhtml_rma_create_save_after*
+3. *simplereturns_adminhtml_rma_edit_save_before*
+4. *simplereturns_adminhtml_rma_edit_save_after*
+5. *simplereturns_adminhtml_rma_status_edit_save_before*
+6. *simplereturns_adminhtml_rma_status_edit_save_after*
 
 Frontend
 --------
 
-1. simplereturns_rma_create_save_before
-2. simplereturns_rma_create_save_after
-3. simplereturns_rma_edit_save_before
-4. simplereturns_rma_edit_save_after
+1. *simplereturns_rma_create_save_before*
+2. *simplereturns_rma_create_save_after*
+3. *simplereturns_rma_edit_save_before*
+4. *simplereturns_rma_edit_save_after*
 
 Events
 ------
@@ -25,7 +25,6 @@ Events
 Event    **simplereturns_adminhtml_rma_create_save_before**
 Class    |AdminhtmlRmaCreateSaveBeforeClass|_
 Area     ``adminhtml``
-Type     ``array``
 Fields   :order_id: ``int``
          :status: ``string``
          :reason: ``string``
@@ -34,14 +33,15 @@ Fields   :order_id: ``int``
          :remote_ip: ``string``
          :token: ``string``
          :created_at: ``string``
+Sample   ``$observer->getEvent()->getStatus();``
 =======  =======================================================
 
 =======  =======================================================
 Event    **simplereturns_adminhtml_rma_create_save_after**
 Class    |AdminhtmlRmaCreateSaveAfterClass|_
 Area     ``adminhtml``
-Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
+Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
 
 =======  =======================================================
@@ -54,6 +54,7 @@ Fields   :rma: ``SimpleReturnInterface``
          :reason: ``string``
          :resolution: ``string``
          :comments: ``string``
+Sample   ``$observer->getEvent()->getReason();``
 =======  =======================================================
 
 =======  =======================================================
@@ -62,6 +63,7 @@ Class    |AdminhtmlRmaEditSaveAfterClass|_
 Area     ``adminhtml``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
+Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
 
 =======  =======================================================
@@ -71,6 +73,7 @@ Area     ``adminhtml``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
          :status: ``string``
+Sample   ``$observer->getEvent()->getStatus();``
 =======  =======================================================
 
 =======  =======================================================
@@ -79,6 +82,7 @@ Class    |AdminhtmlRmaStatusEditSaveAfterClass|_
 Area     ``adminhtml``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
+Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
 
 =======  =======================================================
@@ -94,6 +98,7 @@ Fields   :order_id: ``int``
          :remote_ip: ``string``
          :token: ``string``
          :created_at: ``string``
+Sample   ``$observer->getEvent()->getOrderId();``
 =======  =======================================================
 
 =======  =======================================================
@@ -102,6 +107,7 @@ Class    |FrontendRmaCreateSaveAfterClass|_
 Area     ``frontend``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
+Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
 
 =======  =======================================================
@@ -116,6 +122,7 @@ Fields   :rma_id: ``int``
          :comments: ``string``
          :remote_ip: ``string``
          :token: ``string``
+Sample   ``$observer->getEvent()->getComments();``
 =======  =======================================================
 
 =======  =======================================================
@@ -124,6 +131,7 @@ Class    |FrontendRmaEditSaveAfterClass|_
 Area     ``frontend``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
+Sample   ``$observer->getEvent()->getRma();``
 =======  =======================================================
 
 ..
