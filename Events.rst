@@ -35,6 +35,7 @@ Fields   :order_id: ``int``
          :token: ``string``
          :created_at: ``string``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_adminhtml_rma_create_save_after**
 Class    |AdminhtmlRmaCreateSaveAfterClass|_
@@ -42,6 +43,7 @@ Area     ``adminhtml``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_adminhtml_rma_edit_save_before**
 Class    |AdminhtmlRmaEditSaveBeforeClass|_
@@ -53,6 +55,7 @@ Fields   :rma: ``SimpleReturnInterface``
          :resolution: ``string``
          :comments: ``string``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_adminhtml_rma_edit_save_after**
 Class    |AdminhtmlRmaEditSaveAfterClass|_
@@ -60,6 +63,7 @@ Area     ``adminhtml``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_adminhtml_rma_status_edit_save_before**
 Class    |AdminhtmlRmaStatusEditSaveBeforeClass|_
@@ -68,6 +72,7 @@ Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
          :status: ``string``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_adminhtml_rma_status_edit_save_after**
 Class    |AdminhtmlRmaStatusEditSaveAfterClass|_
@@ -75,6 +80,7 @@ Area     ``adminhtml``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_rma_create_save_before**
 Class    |FrontendRmaCreateSaveBeforeClass|_
@@ -89,6 +95,7 @@ Fields   :order_id: ``int``
          :token: ``string``
          :created_at: ``string``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_rma_create_save_after**
 Class    |FrontendRmaCreateSaveAfterClass|_
@@ -96,6 +103,7 @@ Area     ``frontend``
 Type     ``array``
 Fields   :rma: ``SimpleReturnInterface``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_rma_edit_save_before**
 Class    |FrontendRmaEditSaveBeforeClass|_
@@ -109,6 +117,7 @@ Fields   :rma_id: ``int``
          :remote_ip: ``string``
          :token: ``string``
 =======  =======================================================
+
 =======  =======================================================
 Event    **simplereturns_rma_edit_save_after**
 Class    |FrontendRmaEditSaveAfterClass|_
