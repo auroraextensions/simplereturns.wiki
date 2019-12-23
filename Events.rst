@@ -3,20 +3,20 @@ The following events are currently supported:
 Adminhtml
 ---------
 
-|  [#]_ simplereturns_adminhtml_rma_create_save_before
-|  [#]_ simplereturns_adminhtml_rma_create_save_after
-|  [#]_ simplereturns_adminhtml_rma_edit_save_before
-|  [#]_ simplereturns_adminhtml_rma_edit_save_after
-|  [#]_ simplereturns_adminhtml_rma_status_edit_save_before
-|  [#]_ simplereturns_adminhtml_rma_status_edit_save_after
+1. simplereturns_adminhtml_rma_create_save_before
+2. simplereturns_adminhtml_rma_create_save_after
+3. simplereturns_adminhtml_rma_edit_save_before
+4. simplereturns_adminhtml_rma_edit_save_after
+5. simplereturns_adminhtml_rma_status_edit_save_before
+6. simplereturns_adminhtml_rma_status_edit_save_after
 
 Frontend
 --------
 
-|  [#]_ simplereturns_rma_create_save_before
-|  [#]_ simplereturns_rma_create_save_after
-|  [#]_ simplereturns_rma_edit_save_before
-|  [#]_ simplereturns_rma_edit_save_after
+1. simplereturns_rma_create_save_before
+2. simplereturns_rma_create_save_after
+3. simplereturns_rma_edit_save_before
+4. simplereturns_rma_edit_save_after
 
 Events
 ------
