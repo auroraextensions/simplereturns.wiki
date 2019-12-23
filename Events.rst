@@ -1,5 +1,3 @@
-The following events are currently supported:
-
 Adminhtml
 ---------
 
