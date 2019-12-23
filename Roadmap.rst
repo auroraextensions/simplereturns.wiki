@@ -1,19 +1,28 @@
-This is an approximate roadmap for Simple Returns, and very likely to change over time.
+Carriers
+========
 
-If you have suggestions or feedback, feel free to open an issue.
+1. Fedex [Supported]
+2. UPS [Supported]
+3. USPS [Jan. 2020]
+4. DHL [TBD]
 
-+ Carrier Support
-  - Fedex [Supported]
-  - UPS [Supported]
-  - USPS [Jan. 2020]
-  - DHL [TBD]
-+ REST API [Jan. 2020]
-  - RMA
-  - Package
-  - Shipping Label
-+ Events [TBD]
-  - RMA
-+ GraphQL [TBD]
-  - RMA
-  - Package
-  - Shipping Label
+REST API
+========
+
+1. RMA [Jan. 2020]
+2. Package [Feb. 2020]
+3. Label [Mar. 2020]
+
+Events
+======
+
+1. RMA [Available]
+2. Package [TBD]
+3. Label [TBD]
+
+GraphQL
+======
+
+1. RMA [TBD]
+2. Package [TBD]
+3. Label [TBD]
